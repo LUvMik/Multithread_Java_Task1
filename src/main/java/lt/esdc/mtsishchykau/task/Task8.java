@@ -5,7 +5,7 @@ import org.apache.logging.log4j.Logger;
 
 import static java.lang.Thread.sleep;
 
-public class Task8 {
+public class Task8 { //TODO wait!
     private static final long M = 2000;
 
     public static void main(String[] args) throws InterruptedException {

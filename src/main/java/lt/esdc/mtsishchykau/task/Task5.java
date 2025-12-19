@@ -13,7 +13,7 @@ public class Task5 {
                 Thread.sleep(1_000);
             } catch (InterruptedException e) {
                 LOGGER.info("{} get InterruptedException during sleep", Thread.currentThread().getName());
-                Thread.currentThread().interrupt();
+                Thread.currentThread().interrupt(); //TODO!
             }
         });
 
